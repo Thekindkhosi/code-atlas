@@ -1,0 +1,5 @@
+extension.js
+webview.js
+dist
+.vscode-test*
+package-lock.json

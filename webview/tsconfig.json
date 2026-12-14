@@ -1,0 +1,9 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "target": "ES2020"
+  },
+  "include": ["src", "vite.config.ts", "../tests/**/*.tsx"]
+}

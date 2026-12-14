@@ -1,0 +1,8 @@
+**/*
+!dist/extension.cjs
+!dist/webview/app.js
+!dist/webview/app.css
+!README.md
+!CHANGELOG.md
+!LICENSE
+!package.json

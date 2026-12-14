@@ -1,0 +1,37 @@
+@import "tailwindcss" source("../");
+body {
+  padding: 0;
+  color: var(--vscode-foreground);
+  background: var(--vscode-editor-background);
+  font: var(--vscode-font-size) var(--vscode-font-family);
+}
+header,
+aside {
+  background: var(--vscode-sideBar-background);
+  color: var(--vscode-sideBar-foreground);
+  border: 1px solid var(--vscode-contrastBorder, var(--vscode-panel-border));
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(165px, 21%) 1fr minmax(165px, 23%);
+  min-height: calc(100vh - 46px);
+}
+aside {
+  padding: 1rem;
+}
+aside h2 {
+  text-transform: uppercase;
+  font-size: 0.9em;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+svg,
+[role="status"] {
+  color: var(--vscode-textLink-foreground);
+}
+@media (max-width: 680px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(16rem, 1fr) auto;
+  }
+}

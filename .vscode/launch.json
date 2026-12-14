@@ -5,10 +5,10 @@
       "name": "Run CodeAtlas",
       "type": "extensionHost",
       "request": "launch",
+      "preLaunchTask": "CodeAtlas build",
+      "outFiles": ["${workspaceFolder}/dist/**/*.cjs"],
       "runtimeExecutable": "${execPath}",
-      "args": [
-        "--extensionDevelopmentPath=${workspaceFolder}"
-      ]
+      "args": ["--extensionDevelopmentPath=${workspaceFolder}"]
     }
   ]
 }
